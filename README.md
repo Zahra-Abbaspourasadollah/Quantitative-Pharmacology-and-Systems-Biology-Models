@@ -15,7 +15,6 @@ This repository provides the reference Python and MATLAB implementations of a mu
 │   └── qsp_vitiligo.py  # Reference Python implementation
 ├── matlab/
 │   └── qsp_vitiligo.m   # Reference MATLAB implementation
-├── LICENSE              #
 └── README.md            # Repository documentation
 ```
 
@@ -35,24 +34,21 @@ pip install numpy scipy matplotlib
 ### MATLAB
 - MATLAB (R2020b or later recommended) with standard ODE/optimization toolboxes.
 
-## How to Run
+## Running the Code
 
 ### Python
-To print the reference model outputs and numbers:
 ```bash
 python python/qsp_vitiligo.py
 ```
 
-To run and save the figures:
-```bash
-python python/qsp_vitiligo.py figures
-```
-
 ### MATLAB
-1. Open MATLAB and navigate to the `matlab/` directory (or add it to your MATLAB path).
-2. Run the script:
+Open MATLAB in the repository root and run:
 ```matlab
-run('matlab/qsp_vitiligo.m')
+qsp_vitiligo
 ```
 
-## License
+## Citation
+
+If you use this model in your research, please cite:
+
+> Abbaspourasadollah, Z. et al. *Multi-Scale Quantitative Systems Pharmacology Model for Vitiligo.* (2025).
