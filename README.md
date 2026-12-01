@@ -16,7 +16,7 @@ The model consists of two coupled layers and a quantitative bridge:
 ├── matlab/
 │   └── qsp_vitiligo.m     # Reference MATLAB implementation
 ├── CITATION.cff           # Citation metadata
-├── LICENSE                # MIT License
+├── LICENSE                # 
 └── README.md              # Repository documentation
 ```
 
