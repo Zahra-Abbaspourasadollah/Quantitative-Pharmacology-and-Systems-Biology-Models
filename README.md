@@ -47,8 +47,3 @@ Open MATLAB in the repository root and run:
 qsp_vitiligo
 ```
 
-## Citation
-
-If you use this model in your research, please cite:
-
-> Abbaspourasadollah, Z. et al. *Multi-Scale Quantitative Systems Pharmacology Model for Vitiligo.* (2025).
