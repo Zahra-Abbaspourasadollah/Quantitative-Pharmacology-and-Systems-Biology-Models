@@ -62,4 +62,4 @@ If you use this code in your research, please cite it using the metadata in `CIT
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
