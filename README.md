@@ -1,8 +1,8 @@
 # Quantitative Pharmacology and Systems Biology Models
 
-This repository provides the reference Python and MATLAB implementations for the quantitative systems pharmacology (QSP) model of follicular reserve and delayed repigmentation in vitiligo (Abbaspourasadollah, Z. and Tavassoly, I.).
+This repository provides the reference Python and MATLAB implementations of a multi-scale Quantitative Systems Pharmacology (QSP) model for vitiligo. The codebase integrates:
 
-The model consists of two coupled layers and a quantitative bridge:
+
 - **Mechanistic layer:** 24-state network with 114 parameters.
 - **Clinical layer:** Reduced response model with 8 parameters.
 - **Bridge & Analysis:** Mapping between follicular reserve density and clinical repigmentation rates, aggregate data, parameter estimation routines, virtual population simulations, and stability analysis of untreated lesions.
@@ -12,12 +12,11 @@ The model consists of two coupled layers and a quantitative bridge:
 ```text
 .
 ├── python/
-│   └── qsp_vitiligo.py    # Reference Python implementation
+│   └── qsp_vitiligo.py  # Reference Python implementation
 ├── matlab/
-│   └── qsp_vitiligo.m     # Reference MATLAB implementation
-├── CITATION.cff           # Citation metadata
-├── LICENSE                # 
-└── README.md              # Repository documentation
+│   └── qsp_vitiligo.m   # Reference MATLAB implementation
+├── LICENSE              #
+└── README.md            # Repository documentation
 ```
 
 ## Software Requirements
@@ -44,7 +43,7 @@ To print the reference model outputs and numbers:
 python python/qsp_vitiligo.py
 ```
 
-To generate and save Figures 2–6 into `./figures`:
+To run and save the figures:
 ```bash
 python python/qsp_vitiligo.py figures
 ```
@@ -56,10 +55,4 @@ python python/qsp_vitiligo.py figures
 run('matlab/qsp_vitiligo.m')
 ```
 
-## Citation
-
-If you use this code in your research, please cite it using the metadata in `CITATION.cff` or GitHub's "Cite this repository" feature.
-
 ## License
-
-
