@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Abbaspourasadollah"
+    given-names: "Zahra"
+title: "Quantitative Pharmacology and Systems Biology Models: Follicular Reserve and Delayed Repigmentation in Vitiligo"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Zahra-Abbaspourasadollah/Quantitative-Pharmacology-and-Systems-Biology-Models"
