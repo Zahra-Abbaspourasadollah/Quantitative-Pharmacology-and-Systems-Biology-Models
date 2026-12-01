@@ -32,7 +32,7 @@ pip install numpy scipy matplotlib
 ```
 
 ### MATLAB
-- MATLAB (R2020b or later recommended) with standard ODE/optimization toolboxes.
+- MATLAB with standard ODE/optimization toolboxes.
 
 ## Running the Code
 
